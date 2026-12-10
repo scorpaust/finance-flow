@@ -32,6 +32,9 @@ export default defineConfig({
     baseURL: BASE_URL,
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
+    // Aviso de cookies do Reddit Ads já respondido, para não tapar botões nos
+    // specs; e2e/ad-consent.spec.ts testa o aviso a partir de um browser limpo.
+    storageState: { cookies: [{ name: 'ff_ad_consent', value: 'denied', domain: 'localhost', path: '/', expires: -1, httpOnly: false, secure: false, sameSite: 'Lax' }], origins: [] },
   },
   projects: [
     { name: 'chromium', use: { ...devices['Desktop Chrome'] } },

@@ -21,7 +21,7 @@
           <NuxtLink :to="auth.isAuthenticated ? '/' : '/login?mode=register'" class="btn-primary px-6" data-testid="landing-cta">
             {{ auth.isAuthenticated ? t('landing.ctaOpenApp') : t('landing.ctaStart') }}
           </NuxtLink>
-          <a :href="playUrl" class="btn-secondary px-6 inline-flex items-center gap-2" rel="noopener" target="_blank" data-testid="landing-play">
+          <a :href="playUrl" class="btn-secondary px-6 inline-flex items-center gap-2" rel="noopener" target="_blank" @click="trackPlay" data-testid="landing-play">
             <Smartphone class="w-4 h-4" /> {{ t('landing.ctaPlay') }}
           </a>
         </div>
@@ -133,7 +133,7 @@
           <NuxtLink :to="auth.isAuthenticated ? '/' : '/login?mode=register'" class="btn-primary px-6">
             {{ auth.isAuthenticated ? t('landing.ctaOpenApp') : t('landing.ctaStart') }}
           </NuxtLink>
-          <a :href="playUrl" class="btn-secondary px-6 inline-flex items-center gap-2" rel="noopener" target="_blank">
+          <a :href="playUrl" class="btn-secondary px-6 inline-flex items-center gap-2" rel="noopener" target="_blank" @click="trackPlay">
             <Smartphone class="w-4 h-4" /> {{ t('landing.ctaPlay') }}
           </a>
         </div>
@@ -183,6 +183,9 @@ const auth = useAuthStore()
 
 const locale = computed(() => LANDING_SLUGS[props.slug])
 const playUrl = computed(() => playStoreUrl(locale.value))
+// Reddit Ads: quem segue para a Google Play conta como interessado (só com consentimento).
+const ads = useAdTracking()
+function trackPlay() { void ads.track('Lead') }
 const year = new Date().getFullYear()
 const hasBlog = computed(() => blogPostsFor(props.slug).length > 0)
 const TIERS = ['free', 'pro', 'premium'] as const

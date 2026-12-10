@@ -32,6 +32,7 @@ export function legalFr(updated: string): { privacy: LegalDoc; terms: LegalDoc }
             "Sécurité du compte et prévention des abus (limites de tentatives, journaux de sécurité, 2FA) : intérêt légitime.",
             "Respecter les obligations légales applicables, par exemple fiscales et de facturation : obligation légale.",
             "Les fonctionnalités d'intelligence artificielle n'envoient des données que lorsque tu les utilises (voir le point 5).",
+            "Mesure de nos annonces sur Reddit (pixel de Reddit sur les pages publiques du site) : consentement, que tu peux retirer à tout moment.",
           ],
         },
         {
@@ -46,6 +47,7 @@ export function legalFr(updated: string): { privacy: LegalDoc; terms: LegalDoc }
             "Resend — envoi des e-mails liés au compte et au support (par exemple, le lien pour définir un nouveau mot de passe ou la confirmation d'un message d'aide). Ne reçoit que ton adresse e-mail et le contenu de ces messages.",
             "Twelve Data — données de marché et taux de change. Ne reçoit que des symboles de marché et des paires de devises, jamais de données personnelles ni tes montants.",
             "Sentry — surveillance des erreurs techniques, configurée pour ne pas envoyer le contenu des requêtes, les cookies ni les en-têtes.",
+            "Reddit — mesure des résultats de nos annonces sur Reddit, uniquement sur les pages publiques du site (accueil, blog, connexion et inscription, pages légales) et uniquement si tu acceptes dans l'avis sur les cookies. Le pixel de Reddit enregistre la visite de la page, une éventuelle inscription à l'app (avec un identifiant du compte, jamais ton nom ni ton e-mail) et les clics sur le bouton Google Play, ainsi que des données techniques du navigateur et l'adresse IP. Il n'est jamais chargé dans ton compte, sur les pages de paiement ni dans l'app Android, et ne reçoit jamais tes données financières. Reddit traite ces données selon sa propre politique de confidentialité.",
             "Certains de ces fournisseurs peuvent avoir des sous-traitants ou une infrastructure en dehors de l'Espace économique européen ; dans ce cas, les garanties prévues par le RGPD s'appliquent, notamment les clauses contractuelles types de la Commission européenne.",
           ],
         },
@@ -81,7 +83,7 @@ export function legalFr(updated: string): { privacy: LegalDoc; terms: LegalDoc }
         {
           h: "8. Cookies et stockage local",
           p: [
-            "Nous utilisons uniquement des cookies strictement nécessaires : « session » (te garde connecté, jusqu'à 30 jours), « pending_2fa » (10 minutes, uniquement pendant la vérification à deux facteurs) et « financeflow_locale » (ta langue). Nous conservons aussi ta préférence de verrouillage biométrique dans le stockage local de ton téléphone. Nous n'utilisons pas de cookies publicitaires ni d'analyse comportementale.",
+            "Nous utilisons uniquement des cookies strictement nécessaires : « session » (te garde connecté, jusqu'à 30 jours), « pending_2fa » (10 minutes, uniquement pendant la vérification à deux facteurs) et « financeflow_locale » (ta langue). Nous conservons aussi ta préférence de verrouillage biométrique dans le stockage local de ton téléphone. Sur le site, et uniquement si tu acceptes dans l'avis sur les cookies, le pixel de Reddit dépose des cookies publicitaires (par exemple « _rdt_uuid ») pour mesurer les résultats de nos annonces sur Reddit ; ton choix est conservé dans le cookie « ff_ad_consent » pendant 6 mois. Tu peux le modifier à tout moment avec le bouton en bas de cette page. Nous n'utilisons aucun autre cookie publicitaire ni d'analyse comportementale, et l'app Android n'en utilise aucun.",
           ],
         },
         {

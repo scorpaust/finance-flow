@@ -16,6 +16,7 @@ import { chromium } from '@playwright/test'
 export default async function globalSetup() {
   const browser = await chromium.launch()
   const page = await browser.newPage()
+  await page.context().addCookies([{ name: 'ff_ad_consent', value: 'denied', domain: 'localhost', path: '/' }])
   const base = 'http://localhost:3400'
 
   try {

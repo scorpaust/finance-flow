@@ -255,6 +255,7 @@ definePageMeta({ layout: false })
 
 const auth = useAuthStore()
 const toast = useToastStore()
+const ads = useAdTracking()
 const { t } = useI18n()
 usePublicSeo({ title: () => t('landing.signIn'), path: '/login' })
 const loading = ref(false)
@@ -315,12 +316,15 @@ async function submit() {
 
   try {
     if (mode.value === 'register') {
-      await auth.registerWithPassword({
+      const user = await auth.registerWithPassword({
         name: form.name,
         email: form.email,
         password: form.password,
         acceptTerms: form.acceptTerms,
       })
+      // Conversão para o Reddit Ads (só com consentimento). O id da conta evita
+      // contar o mesmo registo duas vezes; nunca o email.
+      await ads.track('SignUp', { conversionId: String(user._id) })
       toast.success(t('auth.toastAccountCreated'))
       await navigateTo('/')
       return

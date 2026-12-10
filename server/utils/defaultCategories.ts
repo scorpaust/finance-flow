@@ -119,7 +119,7 @@ export async function seedDefaultCategories(userId: unknown, locale: ServerLocal
   await Promise.all(
     DEFAULT_CATEGORIES.map((category, index) =>
       Category.findOneAndUpdate(
-        { userId, name: names[category.key] },
+        { userId: userId as any, name: names[category.key] },
         {
           $setOnInsert: {
             userId,

@@ -32,7 +32,7 @@ export default defineEventHandler(async (event) => {
       })
     }
 
-    const doc = await Investment.create({ ...fields, userId })
+    const doc = await Investment.create({ ...fields, userId } as Parameters<typeof Investment.create>[0])
     return toInvestmentDto(doc)
   }
 

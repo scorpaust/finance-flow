@@ -43,7 +43,8 @@ function ensureTtlIndex(): Promise<unknown> {
 async function hit(key: string, windowMs: number): Promise<{ count: number; expiresAt: Date }> {
   const now = new Date()
   const live = { $gt: ['$expiresAt', now] }
-  // Um só pedido atómico: incrementa dentro da janela, ou recomeça-a.
+  // Um só pedido atómico: incrementa dentro da janela, ou recomeça-a. É um
+  // pipeline de atualização: o Mongoose 9 exige `updatePipeline: true`.
   const update = [
     {
       $set: {
@@ -53,12 +54,12 @@ async function hit(key: string, windowMs: number): Promise<{ count: number; expi
     },
   ]
   try {
-    return (await RateLimitBucket.findOneAndUpdate({ _id: key }, update, { upsert: true, new: true }).lean())!
+    return (await RateLimitBucket.findOneAndUpdate({ _id: key }, update, { upsert: true, new: true, updatePipeline: true }).lean())!
   } catch (e: any) {
     // Dois upserts simultâneos da mesma chave nova: o perdedor recebe E11000 —
     // o documento já existe, basta repetir.
     if (e?.code !== 11000) throw e
-    return (await RateLimitBucket.findOneAndUpdate({ _id: key }, update, { new: true }).lean())!
+    return (await RateLimitBucket.findOneAndUpdate({ _id: key }, update, { new: true, updatePipeline: true }).lean())!
   }
 }
 

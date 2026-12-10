@@ -222,7 +222,7 @@ export async function applyReorg(userId: string, proposalId: string, ops: ReorgO
   const newIds = new Map<string, mongoose.Types.ObjectId>()
   const resolve = (ref: string | null | undefined) => (ref == null ? null : ref.startsWith('new:') ? newIds.get(ref) ?? null : ref)
   const groupOf = async (categoryId: unknown) =>
-    ((await Category.findOne({ _id: categoryId, userId }).select('groupId').lean()) as any)?.groupId ?? null
+    ((await Category.findOne({ _id: categoryId as mongoose.Types.ObjectId, userId }).select('groupId').lean()) as any)?.groupId ?? null
 
   try {
     for (const op of picked) {
@@ -234,7 +234,7 @@ export async function applyReorg(userId: string, proposalId: string, ops: ReorgO
           break
         }
         case 'createCategory': {
-          const c = await Category.create({ userId, name: op.name, type: op.type, icon: op.icon, color: op.color, groupId: resolve(op.group), isDefault: false })
+          const c = await Category.create({ userId, name: op.name, type: op.type, icon: op.icon, color: op.color, groupId: resolve(op.group) as any, isDefault: false })
           newIds.set(`new:${op.key}`, c._id as mongoose.Types.ObjectId)
           snapshot.created.categories.push(String(c._id))
           break

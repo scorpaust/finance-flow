@@ -63,7 +63,8 @@ export default defineEventHandler(async (event) => {
     exchangeRate: resolved.exchangeRate,
     description: head.description,
     categoryId: head.categoryId,
-    groupId: head.groupId || null,
+    // `as any`: o schema aceita null, os tipos do Mongoose 9 não.
+    groupId: (head.groupId || null) as any,
     date: when,
     tags: head.tags || [],
     recurrence,

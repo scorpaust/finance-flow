@@ -26,6 +26,7 @@
     </NuxtLayout>
     <ToastContainer />
     <AppLockOverlay />
+    <AdConsentBanner />
   </div>
 </template>
 

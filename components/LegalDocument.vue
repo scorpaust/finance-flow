@@ -21,6 +21,17 @@
         <h2 class="font-semibold text-white text-lg">{{ s.h }}</h2>
         <p v-for="(para, i) in s.p" :key="i" class="text-white/60 text-sm leading-relaxed">{{ para }}</p>
       </section>
+
+      <!-- Reddit Ads: retirar ou mudar o consentimento dado no aviso de cookies. -->
+      <button
+        v-if="doc === 'privacy' && mounted && ads.supported.value && ads.consent.value"
+        type="button"
+        class="btn-secondary text-sm py-2 px-4"
+        data-testid="ad-consent-manage"
+        @click="ads.resetConsent()"
+      >
+        {{ t('adConsent.manage') }}
+      </button>
     </article>
   </main>
 </template>
@@ -37,6 +48,10 @@ const content = computed(() => {
   const docs = LEGAL_CONTENT[props.doc]
   return docs[locale.value as LegalLocale] || docs.en
 })
+
+const ads = useAdTracking()
+const mounted = ref(false)
+onMounted(() => { mounted.value = true })
 
 usePublicSeo({ title: () => content.value.title, path: `/${props.doc}` })
 </script>

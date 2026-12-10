@@ -1143,5 +1143,13 @@
   },
   "meta": {
     "description": "FinanceFlow: controlla spese, budget e investimenti, con previsioni e analisi basate sull’IA."
+  },
+  "adConsent": {
+    "title": "Cookie pubblicitari",
+    "text": "Con il tuo consenso, usiamo il pixel di Reddit nelle pagine pubbliche del sito per misurare i risultati dei nostri annunci su Reddit. Non viene mai usato nel tuo account né nell’app Android.",
+    "policy": "Informativa sulla privacy",
+    "accept": "Accetta",
+    "reject": "Rifiuta",
+    "manage": "Modifica la scelta sui cookie pubblicitari"
   }
 }

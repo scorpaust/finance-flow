@@ -1143,5 +1143,13 @@
   },
   "meta": {
     "description": "FinanceFlow: Ausgaben, Budgets und Investitionen im Blick, mit KI-Prognosen und -Analysen."
+  },
+  "adConsent": {
+    "title": "Werbe-Cookies",
+    "text": "Mit deiner Zustimmung verwenden wir das Reddit-Pixel auf den öffentlichen Seiten dieser Website, um die Ergebnisse unserer Anzeigen auf Reddit zu messen. In deinem Konto und in der Android-App wird es nie verwendet.",
+    "policy": "Datenschutzerklärung",
+    "accept": "Akzeptieren",
+    "reject": "Ablehnen",
+    "manage": "Auswahl zu Werbe-Cookies ändern"
   }
 }

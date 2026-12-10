@@ -6,7 +6,8 @@ import { isBlogPath } from './blog'
 import { landingLocaleFromPath } from './landing'
 
 export const REDDIT_PIXEL_ID = 'a2_jt2wwkbtj3r4'
-export const REDDIT_PIXEL_SRC = 'https://www.redditstatic.com/ads/pixel.js'
+// Como no código base atual do Events Manager (com ?pixel_id=).
+export const REDDIT_PIXEL_SRC = `https://www.redditstatic.com/ads/pixel.js?pixel_id=${REDDIT_PIXEL_ID}`
 
 // Escolha do visitante: 'granted' ou 'denied'. Sem cookie, ainda não escolheu.
 export const AD_CONSENT_COOKIE = 'ff_ad_consent'

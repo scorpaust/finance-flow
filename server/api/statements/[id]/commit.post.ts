@@ -52,7 +52,7 @@ export default defineEventHandler(async (event) => {
     newNames.set(key, entry)
   }
   for (const [key, { name, types }] of newNames) {
-    const created = await Category.create({ userId, name, type: types.size > 1 ? 'both' : [...types][0], icon: '📁', isDefault: false })
+    const created = await Category.create({ userId, name, type: (types.size > 1 ? 'both' : [...types][0]) as 'income' | 'expense' | 'both', icon: '📁', isDefault: false })
     byName.set(key, created.toObject())
     byId.set(String(created._id), created.toObject())
     doc.createdCategories.push(created._id as any)
@@ -61,7 +61,7 @@ export default defineEventHandler(async (event) => {
 
   // Atualizações: só transações da própria conta.
   const updates = rows.filter((r) => r.action === 'update')
-  const existing = await Transaction.find({ userId, _id: { $in: updates.map((r) => r.existingId) } }).lean()
+  const existing = await Transaction.find({ userId, _id: { $in: updates.map((r) => r.existingId!) } }).lean()
   const existingById = new Map(existing.map((t: any) => [String(t._id), t]))
   if (existingById.size !== new Set(updates.map((r) => r.existingId)).size) throw invalid()
   for (const r of updates) {

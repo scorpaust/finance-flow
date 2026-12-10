@@ -43,7 +43,7 @@
     "chart.js": "^4.4.2",
     "date-fns": "^3.6.0",
     "lucide-vue-next": "^0.383.0",
-    "mongoose": "^8.24.13",
+    "mongoose": "^9.13.4",
     "nuxt": "^3.11.2",
     "otpauth": "^9.5.2",
     "pdf-lib": "^1.17.1",
@@ -104,6 +104,7 @@
     "vue-i18n": "^11.4.28",
     "@intlify/shared": "^11.4.28",
     "@intlify/core-base": "^11.4.28",
-    "@intlify/core": "^11.4.28"
+    "@intlify/core": "^11.4.28",
+    "mongodb": "~7.9.1"
   }
 }

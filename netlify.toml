@@ -9,6 +9,6 @@
   publish = "dist"
 
 [build.environment]
-  NODE_VERSION = "20"
+  NODE_VERSION = "22"
   # Evita instalar o Chromium do Playwright em cada deploy (só os testes o usam).
   PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD = "1"

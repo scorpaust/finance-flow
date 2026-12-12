@@ -7,7 +7,7 @@
 // contratos de consumo do que por as autorizar). Reverter para true a
 // qualquer momento volta a mostrar o aviso de rascunho nas páginas.
 export const LEGAL_IS_DRAFT = false;
-export const LEGAL_UPDATED = "2026-12-10";
+export const LEGAL_UPDATED = "2026-12-11";
 
 import { legalFr } from "./legal/fr";
 import { legalDe } from "./legal/de";
@@ -60,7 +60,7 @@ const PT_EN: Record<LegalDocKey, { "pt-PT": LegalDoc; en: LegalDoc }> = {
             "Segurança da conta e prevenção de abuso (limites de tentativas, registos de segurança, 2FA): interesse legítimo.",
             "Cumprir obrigações legais aplicáveis, por exemplo fiscais e de faturação: obrigação legal.",
             "Funcionalidades de inteligência artificial: só enviam dados quando as usas (ver ponto 5).",
-            "Medição dos nossos anúncios no Reddit (pixel do Reddit nas páginas públicas do site): consentimento, que podes retirar a qualquer momento.",
+            "Medição dos nossos anúncios no Reddit e na Meta (pixels do Reddit e da Meta nas páginas públicas do site): consentimento, que podes retirar a qualquer momento.",
           ],
         },
         {
@@ -76,6 +76,7 @@ const PT_EN: Record<LegalDocKey, { "pt-PT": LegalDoc; en: LegalDoc }> = {
             "Twelve Data — dados de mercado e taxas de câmbio. Só recebe símbolos de mercado e pares de moedas, nunca dados pessoais nem os teus valores.",
             "Sentry — monitorização de erros técnicos; configurada para não enviar o conteúdo dos pedidos, cookies nem cabeçalhos.",
             "Reddit — medição dos resultados dos nossos anúncios no Reddit, só nas páginas públicas do site (apresentação, blog, entrada e registo, páginas legais) e só se aceitares no aviso de cookies. O pixel do Reddit regista a visita à página, um eventual registo na app (com um identificador da conta, nunca o nome nem o email) e cliques no botão da Google Play, juntamente com dados técnicos do browser e o endereço IP. Nunca é carregado dentro da tua conta, nas páginas de pagamento nem na app Android, e nunca recebe os teus dados financeiros. O Reddit trata estes dados segundo a sua própria política de privacidade.",
+            "Meta (Facebook e Instagram) — medição dos resultados dos nossos anúncios no Facebook e no Instagram, nas mesmas condições do Reddit: só nas páginas públicas do site e só se aceitares no aviso de cookies. O pixel da Meta regista a visita à página, um eventual registo na app (com um identificador da conta, nunca o nome nem o email) e cliques no botão da Google Play, juntamente com dados técnicos do browser e o endereço IP; está configurado para não enviar cliques em botões nem dados da página por iniciativa própria. Nunca é carregado dentro da tua conta, nas páginas de pagamento nem na app Android, e nunca recebe os teus dados financeiros. A Meta trata estes dados segundo a sua própria política de privacidade.",
             "Alguns destes fornecedores podem ter subprocessadores ou infraestrutura fora do Espaço Económico Europeu; nesses casos aplicam-se as salvaguardas previstas no RGPD, nomeadamente as cláusulas contratuais-tipo aprovadas pela Comissão Europeia.",
           ],
         },
@@ -111,7 +112,7 @@ const PT_EN: Record<LegalDocKey, { "pt-PT": LegalDoc; en: LegalDoc }> = {
         {
           h: "8. Cookies e armazenamento local",
           p: [
-            'Usamos apenas cookies estritamente necessários: "session" (mantém a tua sessão iniciada, até 30 dias), "pending_2fa" (10 minutos, só durante a verificação de dois fatores) e "financeflow_locale" (o teu idioma). Guardamos ainda a tua preferência de bloqueio biométrico no armazenamento local do telemóvel. No site, e só se aceitares no aviso de cookies, o pixel do Reddit grava cookies de publicidade (por exemplo "_rdt_uuid") para medir os resultados dos nossos anúncios no Reddit; a tua escolha fica guardada no cookie "ff_ad_consent" durante 6 meses. Podes mudá-la a qualquer momento no botão no fim desta página. Não usamos outros cookies de publicidade nem de análise de comportamento, e a app Android não usa nenhum.',
+            'Usamos apenas cookies estritamente necessários: "session" (mantém a tua sessão iniciada, até 30 dias), "pending_2fa" (10 minutos, só durante a verificação de dois fatores) e "financeflow_locale" (o teu idioma). Guardamos ainda a tua preferência de bloqueio biométrico no armazenamento local do telemóvel. No site, e só se aceitares no aviso de cookies, os pixels do Reddit e da Meta gravam cookies de publicidade (por exemplo "_rdt_uuid" e "_fbp") para medir os resultados dos nossos anúncios no Reddit, no Facebook e no Instagram; a tua escolha fica guardada no cookie "ff_ad_consent" durante 6 meses. Podes mudá-la a qualquer momento no botão no fim desta página. Não usamos outros cookies de publicidade nem de análise de comportamento, e a app Android não usa nenhum.',
           ],
         },
         {
@@ -158,7 +159,7 @@ const PT_EN: Record<LegalDocKey, { "pt-PT": LegalDoc; en: LegalDoc }> = {
             "Account security and abuse prevention (attempt limits, security logs, 2FA): legitimate interest.",
             "Complying with applicable legal obligations, such as tax and invoicing: legal obligation.",
             "Artificial-intelligence features only send data when you use them (see section 5).",
-            "Measuring our Reddit ads (Reddit pixel on the public pages of the site): consent, which you can withdraw at any time.",
+            "Measuring our Reddit and Meta ads (Reddit and Meta pixels on the public pages of the site): consent, which you can withdraw at any time.",
           ],
         },
         {
@@ -174,6 +175,7 @@ const PT_EN: Record<LegalDocKey, { "pt-PT": LegalDoc; en: LegalDoc }> = {
             "Twelve Data — market data and exchange rates. It only receives market symbols and currency pairs, never personal data or your amounts.",
             "Sentry — technical error monitoring, configured not to send request content, cookies or headers.",
             "Reddit — measuring the results of our Reddit ads, only on the public pages of the site (home, blog, sign-in and sign-up, legal pages) and only if you accept in the cookie notice. The Reddit pixel records the page visit, a sign-up to the app if you create an account (with an account identifier, never your name or email) and clicks on the Google Play button, together with technical browser data and your IP address. It is never loaded inside your account, on the payment pages or in the Android app, and never receives your financial data. Reddit handles this data under its own privacy policy.",
+            "Meta (Facebook and Instagram) — measuring the results of our Facebook and Instagram ads, under the same conditions as Reddit: only on the public pages of the site and only if you accept in the cookie notice. The Meta pixel records the page visit, a sign-up to the app if you create an account (with an account identifier, never your name or email) and clicks on the Google Play button, together with technical browser data and your IP address; it is configured not to send button clicks or page data on its own. It is never loaded inside your account, on the payment pages or in the Android app, and never receives your financial data. Meta handles this data under its own privacy policy.",
             "Some of these providers may have subprocessors or infrastructure outside the European Economic Area; in that case the safeguards required by the GDPR apply, in particular the European Commission's Standard Contractual Clauses.",
           ],
         },
@@ -209,7 +211,7 @@ const PT_EN: Record<LegalDocKey, { "pt-PT": LegalDoc; en: LegalDoc }> = {
         {
           h: "8. Cookies and local storage",
           p: [
-            'We only use strictly necessary cookies: "session" (keeps you signed in, up to 30 days), "pending_2fa" (10 minutes, only during two-factor verification) and "financeflow_locale" (your language). We also keep your biometric-lock preference in your phone’s local storage. On the website, and only if you accept in the cookie notice, the Reddit pixel sets advertising cookies (for example "_rdt_uuid") to measure the results of our Reddit ads; your choice is stored in the "ff_ad_consent" cookie for 6 months. You can change it at any time with the button at the end of this page. We do not use any other advertising or behavioural analytics cookies, and the Android app uses none.',
+            'We only use strictly necessary cookies: "session" (keeps you signed in, up to 30 days), "pending_2fa" (10 minutes, only during two-factor verification) and "financeflow_locale" (your language). We also keep your biometric-lock preference in your phone’s local storage. On the website, and only if you accept in the cookie notice, the Reddit and Meta pixels set advertising cookies (for example "_rdt_uuid" and "_fbp") to measure the results of our ads on Reddit, Facebook and Instagram; your choice is stored in the "ff_ad_consent" cookie for 6 months. You can change it at any time with the button at the end of this page. We do not use any other advertising or behavioural analytics cookies, and the Android app uses none.',
           ],
         },
         {

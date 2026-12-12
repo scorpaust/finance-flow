@@ -10,8 +10,8 @@ export const REDDIT_PIXEL_ID = 'a2_jt2wwkbtj3r4'
 // Como no código base atual do Events Manager (com ?pixel_id=).
 export const REDDIT_PIXEL_SRC = `https://www.redditstatic.com/ads/pixel.js?pixel_id=${REDDIT_PIXEL_ID}`
 
-// Conjunto de dados "SGE Dinis Miguel Costa" no Gestor de Eventos da Meta.
-export const META_PIXEL_ID = '743371353381132'
+// Conjunto de dados "Dinis Costa - Píxel" no Gestor de Eventos da Meta.
+export const META_PIXEL_ID = '739691976583074'
 export const META_PIXEL_SRC = 'https://connect.facebook.net/en_US/fbevents.js'
 
 // Escolha do visitante: 'granted' ou 'denied'. Sem cookie, ainda não escolheu.

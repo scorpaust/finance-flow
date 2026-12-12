@@ -46,7 +46,7 @@ test('aceitar: PageVisit e SignUp; a conta abre sem o script do Reddit', async (
   await expect.poll(() => pixel.events.filter((e) => e[0] === 'track' && e[1] === 'PageVisit').length).toBe(1)
   expect(pixel.events[0]).toEqual(['init', 'a2_jt2wwkbtj3r4', { optOut: false, useDecimalCurrencyValues: true }])
   await expect.poll(() => pixel.meta.filter((e) => e[0] === 'track' && e[1] === 'PageView').length).toBe(1)
-  expect(pixel.meta.slice(0, 2)).toEqual([['set', 'autoConfig', false, '743371353381132'], ['init', '743371353381132']])
+  expect(pixel.meta.slice(0, 2)).toEqual([['set', 'autoConfig', false, '739691976583074'], ['init', '739691976583074']])
 
   await page.getByTestId('landing-cta').click()
   await page.waitForURL('**/login?mode=register')

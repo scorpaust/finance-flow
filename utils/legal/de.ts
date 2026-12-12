@@ -32,7 +32,7 @@ export function legalDe(updated: string): { privacy: LegalDoc; terms: LegalDoc }
             "Kontosicherheit und Missbrauchsverhinderung (Versuchslimits, Sicherheitsprotokolle, 2FA): berechtigtes Interesse.",
             "Erfüllung geltender rechtlicher Pflichten, etwa steuerlicher und rechnungsbezogener: rechtliche Verpflichtung.",
             "Funktionen mit künstlicher Intelligenz senden nur Daten, wenn du sie nutzt (siehe Abschnitt 5).",
-            "Messung unserer Anzeigen auf Reddit (Reddit-Pixel auf den öffentlichen Seiten der Website): Einwilligung, die du jederzeit widerrufen kannst.",
+            "Messung unserer Anzeigen auf Reddit und Meta (Pixel von Reddit und Meta auf den öffentlichen Seiten der Website): Einwilligung, die du jederzeit widerrufen kannst.",
           ],
         },
         {
@@ -48,6 +48,7 @@ export function legalDe(updated: string): { privacy: LegalDoc; terms: LegalDoc }
             "Twelve Data — Marktdaten und Wechselkurse. Erhält nur Marktsymbole und Währungspaare, nie personenbezogene Daten oder deine Beträge.",
             "Sentry — Überwachung technischer Fehler, so konfiguriert, dass weder Anfrageinhalte noch Cookies oder Header gesendet werden.",
             "Reddit — Messung der Ergebnisse unserer Anzeigen auf Reddit, nur auf den öffentlichen Seiten der Website (Startseite, Blog, Anmeldung und Registrierung, rechtliche Seiten) und nur, wenn du im Cookie-Hinweis zustimmst. Das Reddit-Pixel erfasst den Seitenbesuch, eine eventuelle Registrierung in der App (mit einer Konto-Kennung, nie mit deinem Namen oder deiner E-Mail) und Klicks auf die Google-Play-Schaltfläche, zusammen mit technischen Browserdaten und der IP-Adresse. Es wird nie in deinem Konto, auf den Zahlungsseiten oder in der Android-App geladen und erhält nie deine Finanzdaten. Reddit verarbeitet diese Daten nach seiner eigenen Datenschutzerklärung.",
+            "Meta (Facebook und Instagram) — Messung der Ergebnisse unserer Anzeigen auf Facebook und Instagram, unter denselben Bedingungen wie bei Reddit: nur auf den öffentlichen Seiten der Website und nur, wenn du im Cookie-Hinweis zustimmst. Das Meta-Pixel erfasst den Seitenbesuch, eine eventuelle Registrierung in der App (mit einer Konto-Kennung, nie mit deinem Namen oder deiner E-Mail) und Klicks auf die Google-Play-Schaltfläche, zusammen mit technischen Browserdaten und der IP-Adresse; es ist so konfiguriert, dass es nicht von sich aus Klicks auf Schaltflächen oder Seitendaten sendet. Es wird nie in deinem Konto, auf den Zahlungsseiten oder in der Android-App geladen und erhält nie deine Finanzdaten. Meta verarbeitet diese Daten nach seiner eigenen Datenschutzerklärung.",
             "Einige dieser Anbieter können Unterauftragsverarbeiter oder Infrastruktur außerhalb des Europäischen Wirtschaftsraums haben; in diesem Fall gelten die von der DSGVO vorgesehenen Garantien, insbesondere die Standardvertragsklauseln der Europäischen Kommission.",
           ],
         },
@@ -83,7 +84,7 @@ export function legalDe(updated: string): { privacy: LegalDoc; terms: LegalDoc }
         {
           h: "8. Cookies und lokaler Speicher",
           p: [
-            "Wir verwenden nur unbedingt notwendige Cookies: „session“ (hält dich angemeldet, bis zu 30 Tage), „pending_2fa“ (10 Minuten, nur während der Zwei-Faktor-Prüfung) und „financeflow_locale“ (deine Sprache). Außerdem speichern wir deine Einstellung zur biometrischen Sperre im lokalen Speicher deines Telefons. Auf der Website, und nur wenn du im Cookie-Hinweis zustimmst, setzt das Reddit-Pixel Werbe-Cookies (zum Beispiel „_rdt_uuid“), um die Ergebnisse unserer Anzeigen auf Reddit zu messen; deine Auswahl wird 6 Monate lang im Cookie „ff_ad_consent“ gespeichert. Du kannst sie jederzeit über die Schaltfläche am Ende dieser Seite ändern. Wir verwenden keine anderen Werbe- oder Verhaltensanalyse-Cookies, und die Android-App verwendet keine.",
+            "Wir verwenden nur unbedingt notwendige Cookies: „session“ (hält dich angemeldet, bis zu 30 Tage), „pending_2fa“ (10 Minuten, nur während der Zwei-Faktor-Prüfung) und „financeflow_locale“ (deine Sprache). Außerdem speichern wir deine Einstellung zur biometrischen Sperre im lokalen Speicher deines Telefons. Auf der Website, und nur wenn du im Cookie-Hinweis zustimmst, setzen die Pixel von Reddit und Meta Werbe-Cookies (zum Beispiel „_rdt_uuid“ und „_fbp“), um die Ergebnisse unserer Anzeigen auf Reddit, Facebook und Instagram zu messen; deine Auswahl wird 6 Monate lang im Cookie „ff_ad_consent“ gespeichert. Du kannst sie jederzeit über die Schaltfläche am Ende dieser Seite ändern. Wir verwenden keine anderen Werbe- oder Verhaltensanalyse-Cookies, und die Android-App verwendet keine.",
           ],
         },
         {

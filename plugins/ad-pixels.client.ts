@@ -1,10 +1,10 @@
 import { isAdTrackedPath } from '~/shared/adTracking'
 
-// Liga o pixel do Reddit ao router (ver composables/useAdTracking.ts):
+// Liga os pixels do Reddit e da Meta ao router (ver composables/useAdTracking.ts):
 // - PageVisit em cada página pública, depois de o visitante aceitar;
-// - ao passar de uma página pública para a conta com o pixel já carregado, a
+// - ao passar de uma página pública para a conta com os pixels já carregados, a
 //   navegação passa a ser um carregamento completo, para as páginas da conta
-//   (e o checkout de pagamento) nunca correrem com o script do Reddit.
+//   (e o checkout de pagamento) nunca correrem com scripts de publicidade.
 export default defineNuxtPlugin((nuxtApp) => {
   const ads = useAdTracking()
   if (!ads.supported.value) return

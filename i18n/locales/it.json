@@ -1146,7 +1146,7 @@
   },
   "adConsent": {
     "title": "Cookie pubblicitari",
-    "text": "Con il tuo consenso, usiamo il pixel di Reddit nelle pagine pubbliche del sito per misurare i risultati dei nostri annunci su Reddit. Non viene mai usato nel tuo account né nell’app Android.",
+    "text": "Con il tuo consenso, usiamo i pixel di Reddit e di Meta (Facebook e Instagram) nelle pagine pubbliche del sito per misurare i risultati dei nostri annunci. Non vengono mai usati nel tuo account né nell’app Android.",
     "policy": "Informativa sulla privacy",
     "accept": "Accetta",
     "reject": "Rifiuta",

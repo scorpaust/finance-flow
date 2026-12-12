@@ -32,7 +32,7 @@ export function legalIt(updated: string): { privacy: LegalDoc; terms: LegalDoc }
             "Sicurezza dell'account e prevenzione degli abusi (limiti di tentativi, registri di sicurezza, 2FA): interesse legittimo.",
             "Adempiere agli obblighi di legge applicabili, ad esempio fiscali e di fatturazione: obbligo legale.",
             "Le funzionalità di intelligenza artificiale inviano dati solo quando le usi (vedi il punto 5).",
-            "Misurazione dei nostri annunci su Reddit (pixel di Reddit nelle pagine pubbliche del sito): consenso, che puoi revocare in qualsiasi momento.",
+            "Misurazione dei nostri annunci su Reddit e Meta (pixel di Reddit e di Meta nelle pagine pubbliche del sito): consenso, che puoi revocare in qualsiasi momento.",
           ],
         },
         {
@@ -48,6 +48,7 @@ export function legalIt(updated: string): { privacy: LegalDoc; terms: LegalDoc }
             "Twelve Data — dati di mercato e tassi di cambio. Riceve solo simboli di mercato e coppie di valute, mai dati personali né i tuoi importi.",
             "Sentry — monitoraggio degli errori tecnici, configurato per non inviare il contenuto delle richieste, i cookie né le intestazioni.",
             "Reddit — misurazione dei risultati dei nostri annunci su Reddit, solo nelle pagine pubbliche del sito (presentazione, blog, accesso e registrazione, pagine legali) e solo se accetti nell'avviso sui cookie. Il pixel di Reddit registra la visita alla pagina, un'eventuale registrazione all'app (con un identificativo dell'account, mai il tuo nome né la tua email) e i clic sul pulsante di Google Play, insieme a dati tecnici del browser e all'indirizzo IP. Non viene mai caricato nel tuo account, nelle pagine di pagamento né nell'app Android, e non riceve mai i tuoi dati finanziari. Reddit tratta questi dati secondo la propria informativa sulla privacy.",
+            "Meta (Facebook e Instagram) — misurazione dei risultati dei nostri annunci su Facebook e Instagram, alle stesse condizioni di Reddit: solo nelle pagine pubbliche del sito e solo se accetti nell'avviso sui cookie. Il pixel di Meta registra la visita alla pagina, un'eventuale registrazione all'app (con un identificativo dell'account, mai il tuo nome né la tua email) e i clic sul pulsante di Google Play, insieme a dati tecnici del browser e all'indirizzo IP; è configurato per non inviare di sua iniziativa i clic sui pulsanti né i dati della pagina. Non viene mai caricato nel tuo account, nelle pagine di pagamento né nell'app Android, e non riceve mai i tuoi dati finanziari. Meta tratta questi dati secondo la propria informativa sulla privacy.",
             "Alcuni di questi fornitori possono avere sub-responsabili o infrastrutture al di fuori dello Spazio economico europeo; in tal caso si applicano le garanzie previste dal GDPR, in particolare le clausole contrattuali tipo approvate dalla Commissione europea.",
           ],
         },
@@ -83,7 +84,7 @@ export function legalIt(updated: string): { privacy: LegalDoc; terms: LegalDoc }
         {
           h: "8. Cookie e archiviazione locale",
           p: [
-            "Usiamo solo cookie strettamente necessari: \"session\" (mantiene l'accesso, fino a 30 giorni), \"pending_2fa\" (10 minuti, solo durante la verifica a due fattori) e \"financeflow_locale\" (la tua lingua). Conserviamo inoltre la tua preferenza di blocco biometrico nella memoria locale del telefono. Sul sito, e solo se accetti nell'avviso sui cookie, il pixel di Reddit imposta cookie pubblicitari (per esempio «_rdt_uuid») per misurare i risultati dei nostri annunci su Reddit; la tua scelta resta salvata nel cookie «ff_ad_consent» per 6 mesi. Puoi cambiarla in qualsiasi momento con il pulsante in fondo a questa pagina. Non usiamo altri cookie pubblicitari né di analisi del comportamento, e l'app Android non ne usa nessuno.",
+            "Usiamo solo cookie strettamente necessari: \"session\" (mantiene l'accesso, fino a 30 giorni), \"pending_2fa\" (10 minuti, solo durante la verifica a due fattori) e \"financeflow_locale\" (la tua lingua). Conserviamo inoltre la tua preferenza di blocco biometrico nella memoria locale del telefono. Sul sito, e solo se accetti nell'avviso sui cookie, i pixel di Reddit e di Meta impostano cookie pubblicitari (per esempio «_rdt_uuid» e «_fbp») per misurare i risultati dei nostri annunci su Reddit, Facebook e Instagram; la tua scelta resta salvata nel cookie «ff_ad_consent» per 6 mesi. Puoi cambiarla in qualsiasi momento con il pulsante in fondo a questa pagina. Non usiamo altri cookie pubblicitari né di analisi del comportamento, e l'app Android non ne usa nessuno.",
           ],
         },
         {

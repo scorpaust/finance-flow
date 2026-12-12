@@ -222,14 +222,14 @@ export default defineNuxtConfig({
       headers: {
         'Content-Security-Policy': [
           "default-src 'self'",
-          // Reddit Ads (2026-12-10): o pixel só é carregado no site público e com
+          // Reddit Ads (2026-12-10) e Meta Ads (2026-12-11): os pixels só são carregados no site público e com
           // consentimento (composables/useAdTracking.ts); as páginas da conta
           // nunca o carregam, mesmo com o domínio autorizado aqui.
-          "script-src 'self' 'unsafe-inline' https://www.redditstatic.com",
+          "script-src 'self' 'unsafe-inline' https://www.redditstatic.com https://connect.facebook.net",
           "style-src 'self' 'unsafe-inline'",
           "font-src 'self' data:",
           "img-src 'self' data: blob: https:",
-          "connect-src 'self' https://*.ingest.sentry.io https://*.ingest.de.sentry.io https://*.ingest.us.sentry.io https://pay.easypay.pt https://pay.sandbox.easypay.pt https://*.reddit.com https://www.redditstatic.com",
+          "connect-src 'self' https://*.ingest.sentry.io https://*.ingest.de.sentry.io https://*.ingest.us.sentry.io https://pay.easypay.pt https://pay.sandbox.easypay.pt https://*.reddit.com https://www.redditstatic.com https://www.facebook.com https://connect.facebook.net",
           "frame-src https://pay.easypay.pt https://pay.sandbox.easypay.pt",
           "worker-src 'self' blob:",
           "object-src 'none'",

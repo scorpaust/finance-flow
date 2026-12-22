@@ -31,10 +31,13 @@ function easypayConfig() {
   }
 }
 
+// Produção em `api.prod.easypay.pt` (docs.easypay.pt/docs/environments): o
+// antigo `api.easypay.pt` passou a responder 302 → www.easypay.pt/pt/403 a
+// tudo, o que partiu a criação de checkouts em 2026-12-22.
 const EASYPAY_API_BASE = () =>
   process.env.EASYPAY_API_BASE_URL ||
   (easypayConfig().env === 'production'
-    ? 'https://api.easypay.pt/2.0'
+    ? 'https://api.prod.easypay.pt/2.0'
     : 'https://api.test.easypay.pt/2.0')
 
 async function easypayFetch<T>(
